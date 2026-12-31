@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0119-pascals-triangle-ii](https://github.com/visheshp5/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0229-majority-element-ii](https://github.com/visheshp5/Leetcode/tree/master/0229-majority-element-ii) |
 | [0905-sort-array-by-parity](https://github.com/visheshp5/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [0918-maximum-sum-circular-subarray](https://github.com/visheshp5/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0119-pascals-triangle-ii](https://github.com/visheshp5/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0918-maximum-sum-circular-subarray](https://github.com/visheshp5/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 ## Queue
 |  |
